@@ -1,0 +1,10 @@
+{
+  "condition": "type 2 diabetes",
+  "statuses": [
+    "RECRUITING"
+  ],
+  "phases": [
+    "PHASE3"
+  ],
+  "maxResults": 100
+}

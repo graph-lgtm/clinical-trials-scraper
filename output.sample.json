@@ -1,0 +1,515 @@
+[
+  {
+    "nctId": "NCT04560998",
+    "url": "https://clinicaltrials.gov/study/NCT04560998",
+    "briefTitle": "A Research Study to Compare a Medicine Called Semaglutide Against Placebo in People With Peripheral Arterial Disease and Type 2 Diabetes",
+    "officialTitle": "Effects of Semaglutide on Functional Capacity in Patients With Type 2 Diabetes and Peripheral Arterial Disease",
+    "acronym": "STRIDE",
+    "organization": "Novo Nordisk A/S",
+    "overallStatus": "COMPLETED",
+    "whyStopped": null,
+    "startDate": "2020-10-01",
+    "primaryCompletionDate": "2024-06-05",
+    "completionDate": "2024-07-12",
+    "firstPostedDate": "2020-09-23",
+    "lastUpdatePostedDate": "2026-06-05",
+    "resultsFirstPostedDate": "2025-07-08",
+    "leadSponsor": "Novo Nordisk A/S",
+    "leadSponsorClass": "INDUSTRY",
+    "collaborators": [],
+    "responsibleParty": "",
+    "conditions": [
+      "Diabetes Mellitus, Type 2",
+      "Peripheral Arterial Disease"
+    ],
+    "keywords": null,
+    "studyType": "INTERVENTIONAL",
+    "phases": [
+      "PHASE3"
+    ],
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "masking": "QUADRUPLE",
+    "enrollmentCount": 792,
+    "enrollmentType": "ACTUAL",
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Semaglutide",
+        "description": "Semaglutide is administered subcutaneously (s.c.; under the skin) once-weekly for 52 weeks in a dose escalating manner: 0.25 mg from week 1 to week 4, 0.5 mg from week 5 to week 8 and 1.0 mg from week 9 to week 52."
+      },
+      {
+        "type": "DRUG",
+        "name": "Placebo (semaglutide)",
+        "description": "Placebo (semaglutide) is administered s.c. once-weekly for 52 weeks in a dose escalating manner: 0.25 mg from week 1 to week 4, 0.5 mg from week 5 to week 8 and 1.0 mg from week 9 to week 52."
+      }
+    ],
+    "armGroups": [
+      {
+        "label": "Semaglutide",
+        "type": "EXPERIMENTAL",
+        "description": "Semaglutide given in addition to standard-of-care treatment"
+      },
+      {
+        "label": "Placebo (semaglutide)",
+        "type": "PLACEBO_COMPARATOR",
+        "description": "Placebo given in addition to standard-of-care treatment"
+      }
+    ],
+    "primaryOutcomes": [
+      {
+        "measure": "Change in Maximum Walking Distance on a Constant Load Treadmill Test",
+        "timeFrame": "Baseline (week 0), end of treatment (week 52)"
+      }
+    ],
+    "secondaryOutcomes": [
+      {
+        "measure": "Follow-up Change in Maximum Walking Distance on a Constant Load Treadmill Test",
+        "timeFrame": "Baseline (week 0), end of follow-up (week 57)"
+      },
+      {
+        "measure": "Change in Vascular Quality of Life Questionnaire-6 (VascuQoL-6) Score",
+        "timeFrame": "Baseline (week 0), end of treatment (week 52)"
+      },
+      {
+        "measure": "Change in Pain-free Walking Distance on a Constant Load Treadmill Test",
+        "timeFrame": "Baseline (week 0), end of treatment (week 52)"
+      },
+      {
+        "measure": "Follow-up Change in Pain-free Walking Distance on a Constant Load Treadmill Test",
+        "timeFrame": "Baseline (week 0), end of follow-up (week 57)"
+      },
+      {
+        "measure": "Change in Glycosylated Haemoglobin (HbA1c)",
+        "timeFrame": "Baseline (week 0), end of treatment (week 52)"
+      }
+    ],
+    "sex": "ALL",
+    "minimumAge": "18 Years",
+    "maximumAge": null,
+    "healthyVolunteers": false,
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female, age above or equal to 18 years at the time of signing informed consent. For Japan: Male or female, age above or equal to 20 years at time of signing informed consent\n* Diagnosed wit…",
+    "briefSummary": "This study is done to see if semaglutide has an effect on walking ability compared with placebo (dummy medicine) in people with peripheral arterial disease (PAD) and type 2 diabetes. Participants will either get semaglut…",
+    "detailedDescription": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "hasDmc": false,
+    "centralContacts": [],
+    "overallOfficials": [],
+    "locationsCount": 283,
+    "countries": [
+      "Austria",
+      "Belgium",
+      "Canada",
+      "China",
+      "Czechia"
+    ],
+    "locations": [
+      {
+        "facility": "Cardiology, PC",
+        "city": "Birmingham",
+        "state": "Alabama",
+        "country": "United States",
+        "zip": "35211",
+        "status": null,
+        "contacts": [],
+        "lat": 33.52066,
+        "lon": -86.80249
+      },
+      {
+        "facility": "Cardiovascular Associates of the Southeast",
+        "city": "Birmingham",
+        "state": "Alabama",
+        "country": "United States",
+        "zip": "35243",
+        "status": null,
+        "contacts": [],
+        "lat": 33.52066,
+        "lon": -86.80249
+      },
+      {
+        "facility": "Univ of Alabama Birmingham",
+        "city": "Birmingham",
+        "state": "Alabama",
+        "country": "United States",
+        "zip": "35294",
+        "status": null,
+        "contacts": [],
+        "lat": 33.52066,
+        "lon": -86.80249
+      },
+      {
+        "facility": "Chandler Regional Medical Center",
+        "city": "Chandler",
+        "state": "Arizona",
+        "country": "United States",
+        "zip": "85224",
+        "status": null,
+        "contacts": [],
+        "lat": 33.30616,
+        "lon": -111.84125
+      },
+      {
+        "facility": "Abrazo Diabetes Care Center",
+        "city": "Glendale",
+        "state": "Arizona",
+        "country": "United States",
+        "zip": "85308",
+        "status": null,
+        "contacts": [],
+        "lat": 33.53865,
+        "lon": -112.18599
+      }
+    ],
+    "hasResults": true,
+    "query": "nctIds"
+  },
+  {
+    "nctId": "NCT07931599",
+    "url": "https://clinicaltrials.gov/study/NCT07931599",
+    "briefTitle": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Gluco…",
+    "officialTitle": "Efficacy and Safety of Zenagamtide s.c. Once Weekly Compared to Semaglutide s.c. Once Weekly at Lower Dose Levels in Participants With Type 2 Diabetes Inadequately Controlled on Metformin, SGLT2i, or Both",
+    "acronym": "AMBITION4",
+    "organization": "Novo Nordisk A/S",
+    "overallStatus": "RECRUITING",
+    "whyStopped": null,
+    "startDate": "2026-11-10",
+    "primaryCompletionDate": "2028-07-24",
+    "completionDate": "2028-08-28",
+    "firstPostedDate": "2026-11-12",
+    "lastUpdatePostedDate": "2026-12-15",
+    "resultsFirstPostedDate": null,
+    "leadSponsor": "Novo Nordisk A/S",
+    "leadSponsorClass": "INDUSTRY",
+    "collaborators": [],
+    "responsibleParty": "",
+    "conditions": [
+      "Diabetes Mellitus, Type 2"
+    ],
+    "keywords": null,
+    "studyType": "INTERVENTIONAL",
+    "phases": [
+      "PHASE3"
+    ],
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "masking": "DOUBLE",
+    "enrollmentCount": 1060,
+    "enrollmentType": "ESTIMATED",
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Zenagamtide",
+        "description": "Zenagamtide will be administered subcutaneously once weekly."
+      },
+      {
+        "type": "DRUG",
+        "name": "Semaglutide",
+        "description": "Semaglutide will be administered subcutaneously once weekly."
+      },
+      {
+        "type": "DRUG",
+        "name": "Placebo zenagamtide",
+        "description": "Placebo volume-matched to zenagamtide will be administered subcutaneously once weekly."
+      },
+      {
+        "type": "DRUG",
+        "name": "Placebo semaglutide",
+        "description": "Placebo volume-matched to semaglutide will be administered subcutaneously once weekly."
+      }
+    ],
+    "armGroups": [
+      {
+        "label": "Zenagamtide",
+        "type": "EXPERIMENTAL",
+        "description": "Participants will receive zenagamtide subcutaneously."
+      },
+      {
+        "label": "Semaglutide",
+        "type": "ACTIVE_COMPARATOR",
+        "description": "Participants will receive semaglutide subcutaneously."
+      },
+      {
+        "label": "Placebo zenagamtide",
+        "type": "PLACEBO_COMPARATOR",
+        "description": "Participants will receive placebo matched to zenagamtide subcutaneously."
+      },
+      {
+        "label": "Placebo semaglutide",
+        "type": "PLACEBO_COMPARATOR",
+        "description": "Participants will receive placebo matched to semaglutide subcutaneously."
+      }
+    ],
+    "primaryOutcomes": [
+      {
+        "measure": "Change in glycated haemoglobin (HbA1c)",
+        "timeFrame": "From baseline (week 0) to week 52"
+      }
+    ],
+    "secondaryOutcomes": [
+      {
+        "measure": "Relative change in body weight",
+        "timeFrame": "From baseline (week 0) to week 52"
+      },
+      {
+        "measure": "Change in triglycerides",
+        "timeFrame": "From baseline (week 0) to week 52"
+      },
+      {
+        "measure": "Change in waist circumference",
+        "timeFrame": "From baseline (week 0) to week 52"
+      }
+    ],
+    "sex": "ALL",
+    "minimumAge": "18 Years",
+    "maximumAge": null,
+    "healthyVolunteers": false,
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female (sex assigned at birth, inclusive of all gender identities).\n* Age 18 years or above at the time of signing the informed consent.\n* Diagnosed with type 2 diabetes (T2D) greater than…",
+    "briefSummary": "The study is testing zenagamtide in participants with type 2 diabetes. The purpose of this clinical study is to find out if zenagamtide is safe and effective for treating people who have type 2 diabetes. Participants wil…",
+    "detailedDescription": null,
+    "isFdaRegulatedDrug": true,
+    "isFdaRegulatedDevice": false,
+    "hasDmc": false,
+    "centralContacts": [],
+    "overallOfficials": [],
+    "locationsCount": 157,
+    "countries": [
+      "Argentina",
+      "Brazil",
+      "Bulgaria",
+      "China",
+      "Croatia"
+    ],
+    "locations": [
+      {
+        "facility": "Scripps Whittier Diabetes Inst",
+        "city": "La Jolla",
+        "state": "California",
+        "country": "United States",
+        "zip": "92037",
+        "status": "RECRUITING",
+        "contacts": [],
+        "lat": 32.84727,
+        "lon": -117.2742
+      },
+      {
+        "facility": "First Valley Medical Group",
+        "city": "Lancaster",
+        "state": "California",
+        "country": "United States",
+        "zip": "93534",
+        "status": "RECRUITING",
+        "contacts": [],
+        "lat": 34.69804,
+        "lon": -118.13674
+      },
+      {
+        "facility": "Headlands Research CTR Lincoln",
+        "city": "Lincoln",
+        "state": "California",
+        "country": "United States",
+        "zip": "95648",
+        "status": "RECRUITING",
+        "contacts": [],
+        "lat": 38.89156,
+        "lon": -121.29301
+      },
+      {
+        "facility": "Desert Oasis Hlthcr Med Group",
+        "city": "Palm Springs",
+        "state": "California",
+        "country": "United States",
+        "zip": "92262",
+        "status": "RECRUITING",
+        "contacts": [],
+        "lat": 33.8303,
+        "lon": -116.54529
+      },
+      {
+        "facility": "UC Anschutz Medical Campus",
+        "city": "Aurora",
+        "state": "Colorado",
+        "country": "United States",
+        "zip": "80045",
+        "status": "RECRUITING",
+        "contacts": [],
+        "lat": 39.72943,
+        "lon": -104.83192
+      }
+    ],
+    "hasResults": false,
+    "query": "cond=type 2 diabetes"
+  },
+  {
+    "nctId": "NCT06220773",
+    "url": "https://clinicaltrials.gov/study/NCT06220773",
+    "briefTitle": "A Study to Evaluate the Efficacy and Safety of BR1019A and BR1019B Combination Therapy",
+    "officialTitle": "A Randomized, Double-blind, Multi-center, Phase 3 Study to Evaluate the Efficacy and Safety of BR1019A and BR1019B Combination Therapy in Patients With Essential Hypertension and Type 2 Diabetes Mellitus",
+    "acronym": null,
+    "organization": "Boryung Pharmaceutical Co., Ltd",
+    "overallStatus": "RECRUITING",
+    "whyStopped": null,
+    "startDate": "2024-05-21",
+    "primaryCompletionDate": "2026-12",
+    "completionDate": "2026-12",
+    "firstPostedDate": "2024-01-24",
+    "lastUpdatePostedDate": "2026-12-15",
+    "resultsFirstPostedDate": null,
+    "leadSponsor": "Boryung Pharmaceutical Co., Ltd",
+    "leadSponsorClass": "INDUSTRY",
+    "collaborators": [],
+    "responsibleParty": "",
+    "conditions": [
+      "Essential Hypertension",
+      "Type 2 Diabetes Mellitus"
+    ],
+    "keywords": null,
+    "studyType": "INTERVENTIONAL",
+    "phases": [
+      "PHASE3"
+    ],
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "masking": "DOUBLE",
+    "enrollmentCount": 276,
+    "enrollmentType": "ESTIMATED",
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "BR1019A",
+        "description": "Subjects take the investigational products once a day for 12 weeks."
+      },
+      {
+        "type": "DRUG",
+        "name": "BR1019B",
+        "description": "Subjects take the investigational products once a day for 12 weeks."
+      },
+      {
+        "type": "DRUG",
+        "name": "BR1019C",
+        "description": "Subjects take the investigational products once a day for 12 weeks."
+      },
+      {
+        "type": "DRUG",
+        "name": "BR1019A-1",
+        "description": "Subjects take the investigational products once a day for 12 weeks."
+      },
+      {
+        "type": "DRUG",
+        "name": "BR1019B-1",
+        "description": "Subjects take the investigational products once a day for 12 weeks."
+      }
+    ],
+    "armGroups": [
+      {
+        "label": "BR1019A + BR1019B + BR1019C-1",
+        "type": "EXPERIMENTAL",
+        "description": null
+      },
+      {
+        "label": "BR1019A + BR1019B-1 + BR1019C-1",
+        "type": "ACTIVE_COMPARATOR",
+        "description": null
+      },
+      {
+        "label": "BR1019A-1 + BR1019B + BR1019C-1",
+        "type": "ACTIVE_COMPARATOR",
+        "description": null
+      },
+      {
+        "label": "BR1019A-1 + BR1019B + BR1019C",
+        "type": "OTHER",
+        "description": null
+      }
+    ],
+    "primaryOutcomes": [
+      {
+        "measure": "The change of mean sitting systolic blood pressure from baseline in BR1019A+BR1019B+BR1019C-1 at Week 12 compared to BR1019A-1+BR1019B+BR1019C-1",
+        "timeFrame": "12 weeks from Baseline Visit"
+      },
+      {
+        "measure": "The change of HbA1c from baseline in BR1019A+BR1019B+BR1019C-1 at Week 12 compared to BR1019A+BR1019B-1+BR1019C-1",
+        "timeFrame": "12 weeks from Baseline Visit"
+      }
+    ],
+    "secondaryOutcomes": [],
+    "sex": "ALL",
+    "minimumAge": "19 Years",
+    "maximumAge": null,
+    "healthyVolunteers": false,
+    "eligibilityCriteria": "Inclusion Criteria:\n\n* Those with type 2 diabetes mellitus \\& essential hypertension\n* Those who agree to discontinue existing antihypertensive and/or oral hypoglycemic drugs during the clinical trial\n* Those who are jud…",
+    "briefSummary": "The objective of this clinical study is to Evaluate the Efficacy and Safety of BR1019A and BR1019B combination therapy in Patients with Essential Hypertension and Type 2 Diabetes Mellitus",
+    "detailedDescription": null,
+    "isFdaRegulatedDrug": false,
+    "isFdaRegulatedDevice": false,
+    "hasDmc": false,
+    "centralContacts": [],
+    "overallOfficials": [],
+    "locationsCount": 3,
+    "countries": [
+      "Indonesia",
+      "South Korea"
+    ],
+    "locations": [
+      {
+        "facility": "Rumah Sakit Jantung dan Pembuluh Darah Harapan Kita (RSJPD)",
+        "city": "Jakarta",
+        "state": "DKI Jakarta",
+        "country": "Indonesia",
+        "zip": "11420",
+        "status": "RECRUITING",
+        "contacts": [
+          {
+            "name": "dr. Bambang Widyantoro, Sp.JP(K), PhD",
+            "role": "CONTACT",
+            "phone": "(+62)21 1500034",
+            "email": "cru@pjnhk.go.id"
+          }
+        ],
+        "lat": -6.21462,
+        "lon": 106.84513
+      },
+      {
+        "facility": "Severance Hospital",
+        "city": "Seoul",
+        "state": null,
+        "country": "South Korea",
+        "zip": null,
+        "status": "RECRUITING",
+        "contacts": [
+          {
+            "name": "Seok-min Kang, M.D., Ph.D.",
+            "role": "CONTACT",
+            "phone": null,
+            "email": null
+          }
+        ],
+        "lat": 37.566,
+        "lon": 126.9784
+      },
+      {
+        "facility": "Severance Hospital",
+        "city": "Seoul",
+        "state": null,
+        "country": "South Korea",
+        "zip": null,
+        "status": "RECRUITING",
+        "contacts": [
+          {
+            "name": "Bong-Soo Cha, M.D., Ph.D.",
+            "role": "CONTACT",
+            "phone": null,
+            "email": null
+          }
+        ],
+        "lat": 37.566,
+        "lon": 126.9784
+      }
+    ],
+    "hasResults": false,
+    "query": "cond=type 2 diabetes"
+  }
+]
